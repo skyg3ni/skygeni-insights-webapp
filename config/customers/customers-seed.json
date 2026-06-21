@@ -1,0 +1,52 @@
+[
+    {
+      "customerId": "C0001",
+      "validationLoginId": "admin@cleo.com",
+      "validationPassword": "Crazy200"
+    },
+    {
+      "customerId": "C0003",
+      "validationLoginId": "admin@metricstream.com",
+      "validationPassword": "Crazy200"
+    },
+    {
+      "customerId": "C0007",
+      "validationLoginId": "admin@myvelocity.com",
+      "validationPassword": "Crazy200"
+    },
+    {
+      "customerId": "C0008",
+      "validationLoginId": "admin@mobileum.com",
+      "validationPassword": "Crazy200"
+    },
+    {
+      "customerId": "C0009",
+      "validationLoginId": "admin@alation.com",
+      "validationPassword": "Crazy200"
+    },
+    {
+      "customerId": "C0010",
+      "validationLoginId": "admin@invoca.com",
+      "validationPassword": "Crazy200"
+    },
+    {
+      "customerId": "C0011",
+      "validationLoginId": "admin@itopia.com",
+      "validationPassword": "Crazy200"
+    },
+    {
+      "customerId": "C0013",
+      "validationLoginId": "admin@colortokens.com",
+      "validationPassword": "Crazy200"
+    },
+    {
+      "customerId": "C0015",
+      "validationLoginId": "admin@quantum.com",
+      "validationPassword": "Crazy200"
+    },
+    {
+      "customerId": "C0016",
+      "validationLoginId": "admin@leangroup.com",
+      "validationPassword": "Crazy200"
+    }
+  ]

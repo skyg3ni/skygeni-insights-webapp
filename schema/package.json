@@ -1,0 +1,26 @@
+{
+  "name": "skygeni-schema",
+  "version": "1.0.0",
+  "description": "",
+  "main": "knexfile.js",
+  "scripts": {
+    "test": "jest",
+    "coverage": "jest --coverage"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "commander": "^9.3.0",
+    "knex": "^2.1.0",
+    "log4js": "^6.4.6",
+    "mssql": "^8.1.2",
+    "knex-stringcase": "^1.4.6"
+  },
+  "devDependencies": {
+    "jest": "^24.7.1"
+  },
+  "jest": {
+    "testMatch": [
+      "**/test/**/*test.js"
+    ]
+  }
+}
